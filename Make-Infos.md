@@ -1,4 +1,4 @@
-============================================
+
 PLATFORM_VERSION_CODENAME=REL
 PLATFORM_VERSION=10
 TARGET_PRODUCT=aosp_arm
@@ -17,4 +17,3 @@ HOST_CROSS_2ND_ARCH=x86_64
 HOST_BUILD_TYPE=release
 BUILD_ID=QQ3A.200805.001
 OUT_DIR=out
-============================================
