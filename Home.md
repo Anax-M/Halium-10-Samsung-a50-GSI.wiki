@@ -19,7 +19,8 @@ trying to fix issues with manifests
 
 [Halium Github](https://github.com/Halium)
 
-
+## Credits
+[ Go to Credits ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits)
 
 
 
