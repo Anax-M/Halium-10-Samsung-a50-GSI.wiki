@@ -12,7 +12,7 @@ trying to fix issues with manifests
 
 
 ## Logs
-[ Go to Log Tab ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
+[ Go to Log Tab ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
 
 ## Halium:
 [Halium Docs](https://docs.halium.org/en/latest/)
