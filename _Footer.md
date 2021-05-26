@@ -9,3 +9,4 @@
 [Halium Docs](https://docs.halium.org/en/latest/)
 
 [Halium Github](https://github.com/Halium)
+***
