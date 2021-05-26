@@ -1,9 +1,15 @@
 ***
 #### Overview
 [Home](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
-> [current log](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
+> [Current Log](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
 > 
-> [errors](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/errors)
+> [Errors](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/errors)
+
+> [Progress](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Progress)
+
+[Credits](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits) |
+[Sources](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Sources)
+
 
 
 ### Halium:
