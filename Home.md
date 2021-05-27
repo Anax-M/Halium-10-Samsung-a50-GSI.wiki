@@ -6,16 +6,16 @@ This is the Wiki Home Site for the Samsung A50 Halium Project
 ## Overwiew
 
 Progress:
-> trying to fix issues with manifests
+> [Watch Project](https://github.com/users/AnaxMorden/projects/2)
 
 Errors: 
 > [Go to Site](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/errors)
 
 Logs
-> [ Go to Log Tab ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
+> [Go to Log Tab](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
 
 My Infos
-> [ Make Info ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Make-Infos)
+> [Make Info](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Make-Infos)
 
 ## Halium:
 [Halium Docs](https://docs.halium.org/en/latest/)
@@ -23,7 +23,7 @@ My Infos
 [Halium Github](https://github.com/Halium)
 
 ## Credits
-[ Go to Credits ](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits)
+[ Go to Credits](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits)
 
 
 
