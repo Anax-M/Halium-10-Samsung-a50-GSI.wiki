@@ -13,6 +13,7 @@ Latest Error:
       2395 |                 cpufreq_update_util(rt_rq->rq, SCHED_CPUFREQ_RT);
            |                                          ^~
 #############################################################################################################
+
 Other Error:
 
      kernel/sched/rt.c: In function 'update_rt_load_avg':
