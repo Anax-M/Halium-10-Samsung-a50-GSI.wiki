@@ -12,7 +12,7 @@ Latest Error:
      kernel/sched/rt.c:2395:42: error: 'struct rt_rq' has no member named 'rq'
       2395 |                 cpufreq_update_util(rt_rq->rq, SCHED_CPUFREQ_RT);
            |                                          ^~
-#############################################################################################################
+
 
 Other Error:
 
