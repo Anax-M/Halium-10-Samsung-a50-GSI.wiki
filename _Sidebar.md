@@ -1,5 +1,10 @@
 ## [Home Site](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
+### [Github Project](https://github.com/users/AnaxMorden/projects/2)
 
-## [GSI Test Site](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
 
-## [Credits](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits)
+## [GSI Kernel Site](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
+
+
+
+***
+### [Credits](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits)
