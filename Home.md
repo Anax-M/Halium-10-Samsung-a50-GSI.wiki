@@ -1,7 +1,8 @@
 # Welcome to the Halium-10-Samsung-a50 wiki!
 This is the Wiki Home Site for the Samsung A50 Halium Project
 
-## State : unfinished
+## State : unfinished ( not working on it anymore )
+## State GSI Kernel: unfinished
 
 ## Overwiew
 
