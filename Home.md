@@ -7,12 +7,12 @@ This is the Wiki Home Site for the Samsung A50 Halium GSI Project
 ## Overwiew
 
 Progress:
-> [Watch Project](https://github.com/users/AnaxMorden/projects/2)
+> [Watch Project](https://github.com/AnaxMorden/Halium-10-Samsung-a50-GSI/projects/1)
 
 Errors: 
 > [Go to Issues](https://github.com/AnaxMorden/Halium-10-Samsung-a50/issues)
 >
-> [Watch Project](https://github.com/users/AnaxMorden/projects/3)
+> [Watch Project](https://github.com/AnaxMorden/Halium-10-Samsung-a50-GSI/projects/1)
 for Errors
 
 Logs
