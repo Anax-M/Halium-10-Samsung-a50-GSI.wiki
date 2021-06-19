@@ -3,9 +3,9 @@
 [Home](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki)
 > [Current Log](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/latest-Log)
 > 
-> [Errors](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/errors)
+> [Errors ( Project )](https://github.com/AnaxMorden/Halium-10-Samsung-a50-GSI/projects/1)
 
-> [Progress](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Progress)
+> [Progress ( Project )](https://github.com/AnaxMorden/Halium-10-Samsung-a50-GSI/projects/1)
 
 [Credits](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Credits) |
 [Sources](https://github.com/AnaxMorden/Halium-10-Samsung-a50/wiki/Sources)
